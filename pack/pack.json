@@ -1,15 +1,13 @@
 {
  "version": "1.20.3",
- "sha256": "10c54681ecf10dd35013dd9d982160422fc2fadf511067e38c9ca90336dd03ab",
- "size": 368852940,
+ "sha256": "4dade3f820d372f9d75c6d5c36fb45464d032793c7f63edaaa8673ac72a760b7",
+ "size": 279626201,
  "parts": [
-  "app.zip.part00",
-  "app.zip.part01",
-  "app.zip.part02",
-  "app.zip.part03",
-  "app.zip.part04",
-  "app.zip.part05",
-  "app.zip.part06",
-  "app.zip.part07"
+  "app.7z.part00",
+  "app.7z.part01",
+  "app.7z.part02",
+  "app.7z.part03",
+  "app.7z.part04",
+  "app.7z.part05"
  ]
 }
