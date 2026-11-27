@@ -1,0 +1,15 @@
+{
+ "version": "1.20.3",
+ "sha256": "10c54681ecf10dd35013dd9d982160422fc2fadf511067e38c9ca90336dd03ab",
+ "size": 368852940,
+ "parts": [
+  "app.zip.part00",
+  "app.zip.part01",
+  "app.zip.part02",
+  "app.zip.part03",
+  "app.zip.part04",
+  "app.zip.part05",
+  "app.zip.part06",
+  "app.zip.part07"
+ ]
+}
