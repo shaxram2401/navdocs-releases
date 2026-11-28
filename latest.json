@@ -1,13 +1,12 @@
 {
-  "version": "1.20.10",
+  "version": "1.20.11",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306636,
-  "sha256": "e4bbd978124a8da66dce1e98e8b19697706b59b1d6e4def702487ef6ef117fca",
+  "size": 1306502,
+  "sha256": "968f16b47e95b4016bff64e544141d1537d79536d3789f6ab8bdc39a2f82d5ec",
   "notes": [
-    "My Scaner: printerdan skanerlash va PDF yaratish",
-    "Dasturdan chiqishda tasdiqlash oynasi",
-    "PDF Pro faqat asl hujjatni qabul qiladi",
+    "My Scaner: skanerlar ro'yxati va sozlamalar (manba, rang, sifat, qog'oz, yorqinlik, kontrast)",
+    "Varaq tortgichdan hamma varaqlar bir bosishda",
     "Eski va videokartasiz kompyuterlarda yengilroq ishlaydi"
   ]
 }
