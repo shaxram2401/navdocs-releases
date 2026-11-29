@@ -1,11 +1,11 @@
 {
-  "version": "1.20.19",
+  "version": "1.20.20",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306493,
-  "sha256": "55ec93ee459b3c83c471b899e4b012eea1434fd6376cbbfa4597b4f7927160e4",
+  "size": 1306628,
+  "sha256": "c3abd87cbe884032ae1507b29e78ec1cf07b02432c7aca92c2f77c1d211f7e0a",
   "notes": [
-    "SlideMorph: «Yaratish» tugmasi tepada; xatolik tuzatildi, aniq xabar chiqadi",
-    "SlideMorph — eski taqdimotni 50 xil zamonaviy dizaynga o'tkazadi"
+    "SlideMorph: har slaydda mavzuga mos ikonkalar va bezaklar; slaydlar soni, matn va rasmlar asl holicha qoladi",
+    "Logotip asl joyida, sahifa raqami va bayroq chiziqlari yo'q"
   ]
 }
