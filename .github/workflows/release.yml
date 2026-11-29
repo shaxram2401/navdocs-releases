@@ -17,3 +17,7 @@ jobs:
           V=$(jq -r .version latest.json)
           gh release delete "v$V" -y --cleanup-tag || true
           gh release create "v$V" latest.json NavDocs-Setup.exe -t "NavDocs $V" -n "$(jq -r '.notes|join("\n")' latest.json)" --latest
+          # eski relizlar o'chiriladi — sahifada faqat bitta, eng yangi versiya turadi
+          for t in $(gh release list --limit 200 --json tagName -q '.[].tagName'); do
+            [ "$t" = "v$V" ] || gh release delete "$t" -y --cleanup-tag || true
+          done
