@@ -1,11 +1,11 @@
 {
-  "version": "1.20.20",
+  "version": "1.21.0",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306628,
-  "sha256": "c3abd87cbe884032ae1507b29e78ec1cf07b02432c7aca92c2f77c1d211f7e0a",
+  "size": 1306666,
+  "sha256": "9bf394e3dc7f99aad45c4bdfdac5544c4475b8c57a47ca7102f7b3d9826b3e74",
   "notes": [
-    "SlideMorph: har slaydda mavzuga mos ikonkalar va bezaklar; slaydlar soni, matn va rasmlar asl holicha qoladi",
-    "Logotip asl joyida, sahifa raqami va bayroq chiziqlari yo'q"
+    "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi",
+    "Yangilanish majburiy emas: «Keyinroq» tugmasi, X har doim dasturni yopadi"
   ]
 }
