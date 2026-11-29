@@ -1,11 +1,11 @@
 {
-  "version": "1.20.13",
+  "version": "1.20.14",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306488,
-  "sha256": "330600ce24c0454334f97bfab2dc81330fcd19d5a0dbbb727af4b0a4a7df2858",
+  "size": 1306623,
+  "sha256": "dba5d70ad6c4470391bc024c2d0fa9aab60073760b6c426f486b60bb0d1610ee",
   "notes": [
-    "Excel: xat va buyruqlar PDF sahifasidek joylashadi (o'ng, o'rta, imzo bloki), matn kesilmaydi",
+    "Excel: xat, buyruq, qaror, blanka PDF sahifasidek joylashadi; matn kesilmaydi va yo'qolmaydi",
     "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi"
   ]
 }
