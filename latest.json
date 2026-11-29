@@ -1,11 +1,11 @@
 {
-  "version": "1.20.18",
+  "version": "1.20.19",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306491,
-  "sha256": "c12babcb816df6f2e258d6bca27c9fd5f1dc6164b51488bce9ff1aea70310629",
+  "size": 1306493,
+  "sha256": "55ec93ee459b3c83c471b899e4b012eea1434fd6376cbbfa4597b4f7927160e4",
   "notes": [
-    "Yangi bo'lim: SlideMorph — eski taqdimotni 50 xil zamonaviy dizaynga o'tkazadi (40 tasi hokimiyat uslubida)",
-    "Yangilanish majburiy emas: «Keyinroq» tugmasi, X har doim dasturni yopadi"
+    "SlideMorph: «Yaratish» tugmasi tepada; xatolik tuzatildi, aniq xabar chiqadi",
+    "SlideMorph — eski taqdimotni 50 xil zamonaviy dizaynga o'tkazadi"
   ]
 }
