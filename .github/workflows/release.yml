@@ -1,0 +1,19 @@
+name: release
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .version latest.json)
+          gh release delete "v$V" -y --cleanup-tag || true
+          gh release create "v$V" latest.json NavDocs-Setup.exe -t "NavDocs $V" -n "$(jq -r '.notes|join("\n")' latest.json)" --latest
