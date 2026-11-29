@@ -1,11 +1,24 @@
 {
-  "version": "1.20.14",
+  "version": "1.20.15",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
   "size": 1306623,
   "sha256": "dba5d70ad6c4470391bc024c2d0fa9aab60073760b6c426f486b60bb0d1610ee",
   "notes": [
-    "Excel: xat, buyruq, qaror, blanka PDF sahifasidek joylashadi; matn kesilmaydi va yo'qolmaydi",
-    "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi"
-  ]
+    "Kichik yangilanishlar: endi faqat o'zgargan fayllar yuklanadi (bir necha MB)",
+    "Excel: jadvalli xatlarda sarlavha, shrift va imzo qatori saqlanadi"
+  ],
+  "full": {
+    "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
+    "file": "NavDocs-Setup.exe",
+    "size": 1306623,
+    "sha256": "dba5d70ad6c4470391bc024c2d0fa9aab60073760b6c426f486b60bb0d1610ee",
+    "version": "1.20.14"
+  },
+  "patch": {
+    "base": "1.20.14",
+    "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/patch/NavDocs-Patch-1.20.15.zip",
+    "size": 5639016,
+    "sha256": "72a489d82544819a5474e2af29a5bb993b3320a92befc0a036ba9fa43909c95c"
+  }
 }
