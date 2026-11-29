@@ -1,11 +1,11 @@
 {
-  "version": "1.20.12",
+  "version": "1.20.13",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306497,
-  "sha256": "cc8d0230d3b4b65f0e75eabcc20851124c4cadb570d0fc4523d56126759ecee3",
+  "size": 1306488,
+  "sha256": "330600ce24c0454334f97bfab2dc81330fcd19d5a0dbbb727af4b0a4a7df2858",
   "notes": [
-    "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi (qalbakilashtirishdan himoya)",
-    "Scan va PDF Pro oynalarida elementlar bir xil joyda turadi"
+    "Excel: xat va buyruqlar PDF sahifasidek joylashadi (o'ng, o'rta, imzo bloki), matn kesilmaydi",
+    "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi"
   ]
 }
