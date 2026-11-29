@@ -1,12 +1,11 @@
 {
-  "version": "1.20.11",
+  "version": "1.20.12",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306502,
-  "sha256": "968f16b47e95b4016bff64e544141d1537d79536d3789f6ab8bdc39a2f82d5ec",
+  "size": 1306497,
+  "sha256": "cc8d0230d3b4b65f0e75eabcc20851124c4cadb570d0fc4523d56126759ecee3",
   "notes": [
-    "My Scaner: skanerlar ro'yxati va sozlamalar (manba, rang, sifat, qog'oz, yorqinlik, kontrast)",
-    "Varaq tortgichdan hamma varaqlar bir bosishda",
-    "Eski va videokartasiz kompyuterlarda yengilroq ishlaydi"
+    "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi (qalbakilashtirishdan himoya)",
+    "Scan va PDF Pro oynalarida elementlar bir xil joyda turadi"
   ]
 }
