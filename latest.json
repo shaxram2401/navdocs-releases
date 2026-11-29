@@ -1,12 +1,11 @@
 {
-  "version": "1.20.17",
+  "version": "1.20.18",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306487,
-  "sha256": "040119fc452150834a20c4ab469287207035744fd903afe5914edfddbe64368e",
+  "size": 1306491,
+  "sha256": "c12babcb816df6f2e258d6bca27c9fd5f1dc6164b51488bce9ff1aea70310629",
   "notes": [
-    "Yangilanish majburiy emas: «Keyinroq» tugmasi, X har doim dasturni yopadi",
-    "Excel: xat va buyruqlar PDF sahifasidek joylashadi",
-    "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi"
+    "Yangi bo'lim: SlideMorph — eski taqdimotni 50 xil zamonaviy dizaynga o'tkazadi (40 tasi hokimiyat uslubida)",
+    "Yangilanish majburiy emas: «Keyinroq» tugmasi, X har doim dasturni yopadi"
   ]
 }
