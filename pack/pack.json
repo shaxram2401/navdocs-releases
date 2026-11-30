@@ -1,6 +1,6 @@
 {
- "version": "1.21.0",
- "sha256": "63989f7cd4001dd4a9c4a2c6c19a9075a0b6b800ceb40939bb5e3d72c89d62a9",
- "size": 280013821,
+ "version": "1.21.2",
+ "sha256": "20f3a360240ad34b57e7d205719572f018b5bf71454b068e46379c38efbaf2c5",
+ "size": 279986204,
  "parts": ["app.7z.part00","app.7z.part01","app.7z.part02","app.7z.part03","app.7z.part04","app.7z.part05"]
 }

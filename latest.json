@@ -1,11 +1,10 @@
 {
-  "version": "1.21.0",
+  "version": "1.21.2",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1306666,
-  "sha256": "9bf394e3dc7f99aad45c4bdfdac5544c4475b8c57a47ca7102f7b3d9826b3e74",
+  "size": 1280001,
+  "sha256": "4bf8ce62cf98ada4746f4280e8e384d553297ca192af3e18c31af4861787b98e",
   "notes": [
-    "Imzo, muhr va QR kod Word/Excelga o'tkazilmaydi",
-    "Yangilanish majburiy emas: «Keyinroq» tugmasi, X har doim dasturni yopadi"
+    "PowerPoint qo'shimchasi olib tashlandi: xato oynasi chiqmaydi"
   ]
 }
