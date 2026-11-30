@@ -1,10 +1,10 @@
 {
-  "version": "1.21.2",
+  "version": "1.21.3",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1280001,
-  "sha256": "4bf8ce62cf98ada4746f4280e8e384d553297ca192af3e18c31af4861787b98e",
+  "size": 1280027,
+  "sha256": "cf3ad2f973d8bb54c75280d65981fb285cbdf46ac88d47457871b3f406b61305",
   "notes": [
-    "PowerPoint qo'shimchasi olib tashlandi: xato oynasi chiqmaydi"
+    "Barqarorlik tuzatishlari"
   ]
 }
