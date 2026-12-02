@@ -1,6 +1,13 @@
 {
- "version": "1.21.3",
- "sha256": "d31d4dc6cbc406246d8e6d93963de6f501bfa705eba03b550ca6d4c6b88d59ed",
- "size": 279978199,
- "parts": ["app.7z.part00","app.7z.part01","app.7z.part02","app.7z.part03","app.7z.part04","app.7z.part05"]
+ "version": "1.21.5",
+ "sha256": "74e496409c005861e51ab2fa2d61fd490afa52445f4ec1bbe007890bccc9be42",
+ "size": 274311970,
+ "parts": [
+  "app.7z.part00",
+  "app.7z.part01",
+  "app.7z.part02",
+  "app.7z.part03",
+  "app.7z.part04",
+  "app.7z.part05"
+ ]
 }

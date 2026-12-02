@@ -1,10 +1,12 @@
 {
-  "version": "1.21.3",
+  "version": "1.21.5",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1280027,
-  "sha256": "cf3ad2f973d8bb54c75280d65981fb285cbdf46ac88d47457871b3f406b61305",
+  "size": 1247859,
+  "sha256": "1779236c99d012614c6ae3ab3b1b3502112b817416ac3ca9c8b6adaaf278b7f6",
   "notes": [
-    "Barqarorlik tuzatishlari"
+    "Word va Excel qo‘shimchalaridagi xato oynasi tuzatildi",
+    "Klaviatura (o‘ng Alt + O, G, S, C) barcha tillarda ishlaydi",
+    "Dastur nomi hamma joyda NavDocs"
   ]
 }
