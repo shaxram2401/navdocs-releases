@@ -1,8 +1,8 @@
 {
-  "version": "1.22.2",
+  "version": "1.22.3",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1426667,
-  "sha256": "beee083adef824bc9dc1053281111ad35c5379aa036c3ea5688d2d5b277095f3",
+  "size": 1426507,
+  "sha256": "ca6cfad489444fcdd70ddfb560c290f082b78f737b3e0d857b57161c098754a4",
   "notes": []
 }
