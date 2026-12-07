@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": "1.22.4",
+ "version": "1.22.5",
  "layers": {
   "base": {
    "version": "b-1",
@@ -16,15 +16,17 @@
     "base.7z.part06"
    ],
    "compat": [
-    "1.22.3"
+    "1.22.3",
+    "1.22.4"
    ],
-   "content": "6ee4e593dcec3c1fe206158d5f79ca396977342673b2e4dfcff54803c745a6d2"
+   "content": "6ee4e593dcec3c1fe206158d5f79ca396977342673b2e4dfcff54803c745a6d2",
+   "files": []
   },
   "app": {
-   "version": "1.22.4",
-   "dir": "1.22.4",
-   "sha256": "ad6d747cda36da292928ba01a51ef5ead6e112d534cd5f6791254cc97bbdf7d2",
-   "size": 8228308,
+   "version": "1.22.5",
+   "dir": "1.22.5",
+   "sha256": "14d7cf96256cb96f1805e19e4a98ca0f04874064ec52459d9a3cb3f9669434db",
+   "size": 8232939,
    "parts": [
     "app.7z.part01"
    ],
