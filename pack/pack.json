@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": "1.22.5",
+ "version": "1.22.6",
  "layers": {
   "base": {
    "version": "b-1",
@@ -17,16 +17,17 @@
    ],
    "compat": [
     "1.22.3",
-    "1.22.4"
+    "1.22.4",
+    "1.22.5"
    ],
    "content": "6ee4e593dcec3c1fe206158d5f79ca396977342673b2e4dfcff54803c745a6d2",
    "files": []
   },
   "app": {
-   "version": "1.22.5",
-   "dir": "1.22.5",
-   "sha256": "14d7cf96256cb96f1805e19e4a98ca0f04874064ec52459d9a3cb3f9669434db",
-   "size": 8232939,
+   "version": "1.22.6",
+   "dir": "1.22.6",
+   "sha256": "47c8605e09b7b1821531074406275efe0ca2e81c371500d7416880785316fa0f",
+   "size": 8174759,
    "parts": [
     "app.7z.part01"
    ],
@@ -75,6 +76,7 @@
     "resources/pyconv/pdfinfo.py",
     "resources/pyconv/skaner.py",
     "resources/pyconv/slidemorph.py",
+    "resources/pyconv/sm_check.py",
     "resources/pyconv/sm_designs.py",
     "resources/pyconv/sm_icons/LICENSE-lucide.txt",
     "resources/pyconv/sm_icons/award.png",
@@ -151,11 +153,13 @@
     "resources/pyconv/sm_icons/wifi.png",
     "resources/pyconv/sm_icons/wrench.png",
     "resources/pyconv/sm_icons/zap.png",
+    "resources/pyconv/sm_keep.py",
     "resources/pyconv/tests/eval_modes.py",
     "resources/pyconv/tests/test_agent_noisy.py",
     "resources/pyconv/tests/test_geo.py",
     "resources/pyconv/tests/test_guard.py",
     "resources/pyconv/tests/test_server_e2e.py",
+    "resources/pyconv/tests/test_slidemorph.py",
     "resources/pyconv/tools/fetch_e5.py"
    ]
   }
