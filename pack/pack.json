@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "version": "1.22.7",
+ "version": "1.22.8",
  "layers": {
   "base": {
-   "version": "b-1",
-   "dir": "1.22.4",
-   "sha256": "7e2583f4a26e5a5bf36ed3e82237c153b16a8245cd9ab4dde17dbb22ec7f19cc",
-   "size": 272574106,
+   "version": "b-2",
+   "dir": "1.22.8",
+   "sha256": "13eada69ef9ac7674286e8e2aa5ebfb38d79543d29fe8cd24fa48bb47701ed33",
+   "size": 272574118,
    "parts": [
     "base.7z.part01",
     "base.7z.part02",
@@ -15,20 +15,13 @@
     "base.7z.part05",
     "base.7z.part06"
    ],
-   "compat": [
-    "1.22.3",
-    "1.22.4",
-    "1.22.5",
-    "1.22.6"
-   ],
-   "content": "6ee4e593dcec3c1fe206158d5f79ca396977342673b2e4dfcff54803c745a6d2",
-   "files": []
+   "content": "6ee4e593dcec3c1fe206158d5f79ca396977342673b2e4dfcff54803c745a6d2"
   },
   "app": {
-   "version": "1.22.7",
-   "dir": "1.22.7",
-   "sha256": "47fd07737ebe8e56289461d9cf99fc9ebf74b22ae86078205b6af2509074073e",
-   "size": 8194710,
+   "version": "1.22.8",
+   "dir": "1.22.8",
+   "sha256": "7cca9b78a3a4f836f4ac779fae0478f03046885def4ace008c244adfaa4d897e",
+   "size": 8325382,
    "parts": [
     "app.7z.part01"
    ],
@@ -48,6 +41,7 @@
     "resources/pyconv/agent/router.py",
     "resources/pyconv/agent/semantic.py",
     "resources/pyconv/agent/tools.py",
+    "resources/pyconv/agent/tz.py",
     "resources/pyconv/agent/uznorm.py",
     "resources/pyconv/agent/web.py",
     "resources/pyconv/agent/workspace.py",
@@ -55,6 +49,8 @@
     "resources/pyconv/data/faq.json",
     "resources/pyconv/data/geo.txt",
     "resources/pyconv/data/synonyms.json",
+    "resources/pyconv/data/tz.txt",
+    "resources/pyconv/data/tz_cities.txt",
     "resources/pyconv/engine/ai/cyr.txt",
     "resources/pyconv/engine/ai/latin.txt",
     "resources/pyconv/engine/ai/lex_clean_lat.txt.gz",
@@ -157,10 +153,15 @@
     "resources/pyconv/sm_keep.py",
     "resources/pyconv/tests/eval_modes.py",
     "resources/pyconv/tests/test_agent_noisy.py",
+    "resources/pyconv/tests/test_excel_lines.py",
     "resources/pyconv/tests/test_geo.py",
     "resources/pyconv/tests/test_guard.py",
+    "resources/pyconv/tests/test_ocr_fixes.py",
+    "resources/pyconv/tests/test_ocr_text.py",
+    "resources/pyconv/tests/test_qr.py",
     "resources/pyconv/tests/test_server_e2e.py",
     "resources/pyconv/tests/test_slidemorph.py",
+    "resources/pyconv/tests/test_tz.py",
     "resources/pyconv/tools/fetch_e5.py"
    ]
   }
