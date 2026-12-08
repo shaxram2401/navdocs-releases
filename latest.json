@@ -1,8 +1,12 @@
 {
-  "version": "1.22.8",
+  "version": "1.23.0",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1429784,
-  "sha256": "7004db625031ade1bc3c66cf959b9efb1683b565d80cd88a4a9ab462da10a89b",
-  "notes": []
+  "size": 1429684,
+  "sha256": "65ed551357f506dae2b9de38a53507912ff24359bf135f84ccc0f8777ec9d32a",
+  "notes": [
+    "SlaydMorph: shablonlar tugmasi, foizli jarayon, natija avtomatik Yuklamalarga tushadi",
+    "My File: tugmalar kattaroq; bo'limlar orasida bitta ish qoidasi (eski ish avtomatik tozalanadi)",
+    "SlaydMorph «qotib qolish» xatosi tuzatildi, .pptx xato xabarlari aniqroq"
+  ]
 }
