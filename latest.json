@@ -1,12 +1,13 @@
 {
-  "version": "1.23.0",
+  "version": "1.24.0",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1429684,
-  "sha256": "65ed551357f506dae2b9de38a53507912ff24359bf135f84ccc0f8777ec9d32a",
+  "size": 1554309,
+  "sha256": "01d719df47d57b800f6c78c54debe5336a09f9259ba84aa370dd5b6cb2c5284b",
   "notes": [
+    "Yangi dumaloq NavDocs belgisi",
+    "AI NAV robot va yulduzcha animatsiyasi faqat NavDocs oldingi planda (fokusda) bo'lganda ishlaydi",
     "SlaydMorph: shablonlar tugmasi, foizli jarayon, natija avtomatik Yuklamalarga tushadi",
-    "My File: tugmalar kattaroq; bo'limlar orasida bitta ish qoidasi (eski ish avtomatik tozalanadi)",
-    "SlaydMorph «qotib qolish» xatosi tuzatildi, .pptx xato xabarlari aniqroq"
+    "My File: kattaroq tugmalar; bo'limlar orasida bitta ish qoidasi"
   ]
 }

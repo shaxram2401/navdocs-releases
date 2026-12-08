@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "version": "1.23.0",
+ "version": "1.24.0",
  "layers": {
   "base": {
-   "version": "b-2",
-   "dir": "1.22.8",
-   "sha256": "13eada69ef9ac7674286e8e2aa5ebfb38d79543d29fe8cd24fa48bb47701ed33",
-   "size": 272574118,
+   "version": "b-3",
+   "dir": "1.24.0",
+   "sha256": "789304dd7ca88951ba4ebe8b2a631438108ce4c6209246c07f5f09de27f773cf",
+   "size": 272664242,
    "parts": [
     "base.7z.part01",
     "base.7z.part02",
@@ -15,17 +15,13 @@
     "base.7z.part05",
     "base.7z.part06"
    ],
-   "compat": [
-    "1.22.8"
-   ],
-   "content": "6ee4e593dcec3c1fe206158d5f79ca396977342673b2e4dfcff54803c745a6d2",
-   "files": []
+   "content": "eecd6f32de100eaf62f56d000cc3f21a3ac025e25c80e56a5022169e3f6d7d66"
   },
   "app": {
-   "version": "1.23.0",
-   "dir": "1.23.0",
-   "sha256": "d81a617ee6289a846fa4a0f3f9e31e0f320a5ff594d437250890f0c3259f321b",
-   "size": 8328650,
+   "version": "1.24.0",
+   "dir": "1.24.0",
+   "sha256": "7b125efd0df2f3a8034bfcbba66a41413aac40ed9b0b09f062339759a440c37f",
+   "size": 8379590,
    "parts": [
     "app.7z.part01"
    ],
