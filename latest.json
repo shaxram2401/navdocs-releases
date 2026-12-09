@@ -1,11 +1,10 @@
 {
-  "version": "1.27.2",
+  "version": "1.27.3",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1496540,
-  "sha256": "5a36d5847cd2e7b3d355153658b8d099d553f100cc9db2ee07121832cf2e6e0b",
+  "size": 1496332,
+  "sha256": "06d42c407d43e1bd53d17c07d3bf917ccdf972e687624a66058ea7f9cbf16cd3",
   "notes": [
-    "Yon menyu yangilandi: tanlangan bo'limda katta 3D belgi, qolganlarida yengil chiziqli belgilar",
-    "My File: eski AI belgisi olib tashlandi"
+    "Yon menyu tepasidagi rasm yangilandi: NavDocs, hujjat papkalari va O'zbekiston gerbi"
   ]
 }
