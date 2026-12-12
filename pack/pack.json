@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": "1.27.3",
+ "version": "1.27.4",
  "layers": {
   "base": {
    "version": "b-4",
@@ -18,16 +18,17 @@
    "compat": [
     "1.25.0",
     "1.27.0",
-    "1.27.2"
+    "1.27.2",
+    "1.27.3"
    ],
    "content": "03121555a538087755fba946d18f8e7181ed497ad9002f251b50259d39c0f825",
    "files": []
   },
   "app": {
-   "version": "1.27.3",
-   "dir": "1.27.3",
-   "sha256": "600f834a1dba1281686bf3b4c3a205b151c4025f823da8f96be71d7ec22f434b",
-   "size": 8570181,
+   "version": "1.27.4",
+   "dir": "1.27.4",
+   "sha256": "4b2966b169228f730755d9c7aa8a02efeb798f48be3f26fa72972bd2ee0880d8",
+   "size": 8497222,
    "parts": [
     "app.7z.part01"
    ],
@@ -37,24 +38,20 @@
     "resources/office/NavDocs.dotm",
     "resources/office/NavDocs.xlam",
     "resources/pyconv/agent/__init__.py",
-    "resources/pyconv/agent/embed.py",
-    "resources/pyconv/agent/faq.py",
-    "resources/pyconv/agent/faq_baseline.py",
     "resources/pyconv/agent/fixtext.py",
     "resources/pyconv/agent/geo.py",
     "resources/pyconv/agent/index.py",
     "resources/pyconv/agent/loader.py",
+    "resources/pyconv/agent/policy.py",
     "resources/pyconv/agent/router.py",
-    "resources/pyconv/agent/semantic.py",
+    "resources/pyconv/agent/textkey.py",
     "resources/pyconv/agent/tools.py",
     "resources/pyconv/agent/tz.py",
     "resources/pyconv/agent/uznorm.py",
     "resources/pyconv/agent/web.py",
     "resources/pyconv/agent/workspace.py",
     "resources/pyconv/agent_server.py",
-    "resources/pyconv/data/faq.json",
     "resources/pyconv/data/geo.txt",
-    "resources/pyconv/data/synonyms.json",
     "resources/pyconv/data/tz.txt",
     "resources/pyconv/data/tz_cities.txt",
     "resources/pyconv/engine/ai/cyr.txt",
@@ -157,17 +154,26 @@
     "resources/pyconv/sm_icons/wrench.png",
     "resources/pyconv/sm_icons/zap.png",
     "resources/pyconv/sm_keep.py",
-    "resources/pyconv/tests/eval_modes.py",
-    "resources/pyconv/tests/test_agent_noisy.py",
     "resources/pyconv/tests/test_excel_lines.py",
     "resources/pyconv/tests/test_geo.py",
     "resources/pyconv/tests/test_guard.py",
     "resources/pyconv/tests/test_ocr_fixes.py",
     "resources/pyconv/tests/test_ocr_text.py",
+    "resources/pyconv/tests/test_policy.py",
     "resources/pyconv/tests/test_qr.py",
     "resources/pyconv/tests/test_server_e2e.py",
     "resources/pyconv/tests/test_slidemorph.py",
-    "resources/pyconv/tests/test_tz.py",
+    "resources/pyconv/tests/test_tz.py"
+   ],
+   "remove": [
+    "resources/pyconv/agent/embed.py",
+    "resources/pyconv/agent/faq.py",
+    "resources/pyconv/agent/faq_baseline.py",
+    "resources/pyconv/agent/semantic.py",
+    "resources/pyconv/data/faq.json",
+    "resources/pyconv/data/synonyms.json",
+    "resources/pyconv/tests/eval_modes.py",
+    "resources/pyconv/tests/test_agent_noisy.py",
     "resources/pyconv/tools/fetch_e5.py"
    ]
   }

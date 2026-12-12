@@ -1,10 +1,11 @@
 {
-  "version": "1.27.3",
+  "version": "1.27.4",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
   "file": "NavDocs-Setup.exe",
-  "size": 1496332,
-  "sha256": "06d42c407d43e1bd53d17c07d3bf917ccdf972e687624a66058ea7f9cbf16cd3",
+  "size": 1496463,
+  "sha256": "e8d87e393172bf6cc54dd8cfeca3f2e3532577b7547fb96a4baeae78db678766",
   "notes": [
-    "Yon menyu tepasidagi rasm yangilandi: NavDocs, hujjat papkalari va O'zbekiston gerbi"
+    "Yon menyu rasmi avvalgi holiga qaytarildi",
+    "AI NAV yangilandi: mahalliy FAQ olib tashlandi, rad etish siyosati yangilandi"
   ]
 }
