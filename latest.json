@@ -1,13 +1,13 @@
 {
-  "version": "1.3.0",
-  "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/NavDocs-Setup.exe",
-  "file": "NavDocs-Setup.exe",
-  "size": 1496953,
-  "sha256": "bf8aee1b83eb59b1965be7138c0a12a90558a819ca9a5ea319d4a85e40b3470e",
+  "version": "1.3.2",
+  "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/AINav-Setup.exe",
+  "file": "AINav-Setup.exe",
+  "size": 2860129,
+  "sha256": "fbbf3ad5ebb6530bd77e3f69652649c94abe8455a5908934e1063e1bffc22e2d",
   "notes": [
-    "AI NAV: yangi bosh ekran, 6 ta bo'lim (Matn muharriri, PDF Pro, Slayd Morph, TezYoz, HD rasm, Yordamchi)",
-    "Yordamchi: eslatmalar, Windows bildirishnomasi, o'tkazib yuborilganlar uchun \"kech\" belgisi",
-    "Yangi harflar: O, G, S, C ni 3 marta bosing — ö ğ ş ç (Backspace bilan qaytariladi)",
-    "Faylni oynaga sudrab tashlash tuzatildi"
+    "Eslatmalar endi umumiy: telefonda (@AI_Navbot) qo‘shganingiz kompyuterda, kompyuterda qo‘shganingiz telefonda chiqadi",
+    "Yangi dizayn: rangli bo‘limlar va belgilar",
+    "AI Nav Klaviatura: harflar uchun 3 marta, tez iboralar uchun 4 marta bosish",
+    "Yangi o‘rnatish oynasi"
   ]
 }
