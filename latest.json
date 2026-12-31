@@ -1,13 +1,13 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.4",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/AINav-Setup.exe",
   "file": "AINav-Setup.exe",
-  "size": 2860129,
-  "sha256": "fbbf3ad5ebb6530bd77e3f69652649c94abe8455a5908934e1063e1bffc22e2d",
+  "size": 2963951,
+  "sha256": "80c80a8ee43487aea97d92bcba5b21b7176777e78b7609ede6d8dcc240e54380",
   "notes": [
-    "Eslatmalar endi umumiy: telefonda (@AI_Navbot) qo‘shganingiz kompyuterda, kompyuterda qo‘shganingiz telefonda chiqadi",
-    "Yangi dizayn: rangli bo‘limlar va belgilar",
-    "AI Nav Klaviatura: harflar uchun 3 marta, tez iboralar uchun 4 marta bosish",
-    "Yangi o‘rnatish oynasi"
+    "Yangi bo‘lim «Scaut»: hujjat tashlaysiz, ichidan so‘ragan narsangizni topib, qayerda turganini aytadi. Internetsiz ishlaydi",
+    "Studio: Slayd Pro va HD rasm bir bo‘limda",
+    "Slayd Pro: yangi shablonlar, hokimiyat uslublari va gerb tanlovi, matn yoki fayldan taqdimot yaratish",
+    "Eslatmalar tezroq yangilanadi, kichik tuzatishlar"
   ]
 }
