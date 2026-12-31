@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": "1.3.2",
+ "version": "1.3.4",
  "layers": {
   "base": {
    "version": "b-1",
@@ -17,16 +17,17 @@
    ],
    "compat": [
     "1.3.0",
-    "1.3.1"
+    "1.3.1",
+    "1.3.2"
    ],
    "content": "cebfad9760246d9dfc5d766f1be277828e74402a2ebc40622dca7c8234d64f8e",
    "files": []
   },
   "app": {
-   "version": "1.3.2",
-   "dir": "1.3.2",
-   "sha256": "dfdb6b83053292c89e8c73d7782cbb8d8fdaf58196d06d14894802ee6a395e2f",
-   "size": 68283157,
+   "version": "1.3.4",
+   "dir": "1.3.4",
+   "sha256": "b50525a52497e229d650cec778779c443678c679dc6ecd0f2e172ae9ef9f0e74",
+   "size": 70581884,
    "parts": [
     "app.7z.part01",
     "app.7z.part02"
@@ -72,13 +73,16 @@
     "resources/pyconv/engine/tablefind.py",
     "resources/pyconv/engine/tessapi.py",
     "resources/pyconv/hdrasm.py",
+    "resources/pyconv/hujjat.py",
     "resources/pyconv/netlock.py",
     "resources/pyconv/p2w.py",
     "resources/pyconv/pdfinfo.py",
     "resources/pyconv/skaner.py",
     "resources/pyconv/slidemorph.py",
     "resources/pyconv/sm_check.py",
+    "resources/pyconv/sm_davlat.py",
     "resources/pyconv/sm_designs.py",
+    "resources/pyconv/sm_gerb.py",
     "resources/pyconv/sm_icons/LICENSE-lucide.txt",
     "resources/pyconv/sm_icons/award.png",
     "resources/pyconv/sm_icons/baby.png",
@@ -107,6 +111,8 @@
     "resources/pyconv/sm_icons/file-text.png",
     "resources/pyconv/sm_icons/flag-triangle-right.png",
     "resources/pyconv/sm_icons/gem.png",
+    "resources/pyconv/sm_icons/gerb/uz-kirill.png",
+    "resources/pyconv/sm_icons/gerb/uz-lotin.png",
     "resources/pyconv/sm_icons/globe.png",
     "resources/pyconv/sm_icons/graduation-cap.png",
     "resources/pyconv/sm_icons/hammer.png",
@@ -154,18 +160,26 @@
     "resources/pyconv/sm_icons/wifi.png",
     "resources/pyconv/sm_icons/wrench.png",
     "resources/pyconv/sm_icons/zap.png",
+    "resources/pyconv/sm_inplace.py",
     "resources/pyconv/sm_keep.py",
+    "resources/pyconv/sm_make.py",
+    "resources/pyconv/sm_styles.py",
     "resources/pyconv/tests/test_excel_lines.py",
     "resources/pyconv/tests/test_geo.py",
     "resources/pyconv/tests/test_guard.py",
+    "resources/pyconv/tests/test_hujjat.py",
     "resources/pyconv/tests/test_ocr_fixes.py",
     "resources/pyconv/tests/test_ocr_text.py",
+    "resources/pyconv/tests/test_pdf_fit.py",
     "resources/pyconv/tests/test_policy.py",
     "resources/pyconv/tests/test_qr.py",
     "resources/pyconv/tests/test_scan_reread.py",
     "resources/pyconv/tests/test_server_e2e.py",
     "resources/pyconv/tests/test_slidemorph.py",
-    "resources/pyconv/tests/test_tz.py"
+    "resources/pyconv/tests/test_sm_make.py",
+    "resources/pyconv/tests/test_tz.py",
+    "resources/pyconv/vendor/apsw/LICENSE",
+    "resources/pyconv/vendor/apsw/__init__.cp312-win_amd64.pyd"
    ]
   }
  }
