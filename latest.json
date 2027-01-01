@@ -1,10 +1,12 @@
 {
-  "version": "1.3.5",
+  "version": "1.7.1",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/AINav-Setup.exe",
   "file": "AINav-Setup.exe",
-  "size": 2963881,
-  "sha256": "0b1a71c7c16d560b775e15d951d0d0f75cae924f5549914ca49287b295143004",
+  "size": 2760362,
+  "sha256": "bc7f79ae84b81248e633c1c644d6a4cedc98d0f59b5baff1bcd1f74842f2d295",
   "notes": [
-    "Slayd Studio: 70 ta uslubda matn o‘qilishi va bezaklardagi nuqsonlar tuzatildi"
+    "Dastur endi NavDocs: yangi nom, yangi logo va yangi dizayn",
+    "Scan AI qaytdi: My Studio ichida",
+    "Klaviaturada yangi W-key rejimi, Word va Excel tugmalarida tuzatishlar"
   ]
 }
