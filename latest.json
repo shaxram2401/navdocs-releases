@@ -1,12 +1,12 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "url": "https://raw.githubusercontent.com/shaxram2401/navdocs-releases/main/AINav-Setup.exe",
   "file": "AINav-Setup.exe",
-  "size": 2760362,
-  "sha256": "bc7f79ae84b81248e633c1c644d6a4cedc98d0f59b5baff1bcd1f74842f2d295",
+  "size": 2760651,
+  "sha256": "cdfc0f1ef760e9b70c97de18e7b5e447298ecb5492d5330ec8f0d8efb22214a8",
   "notes": [
-    "Dastur endi NavDocs: yangi nom, yangi logo va yangi dizayn",
-    "Scan AI qaytdi: My Studio ichida",
-    "Klaviaturada yangi W-key rejimi, Word va Excel tugmalarida tuzatishlar"
+    "Dastur tezlashdi: yozish, sichqoncha va bo'limlar yengil ishlaydi",
+    "Klaviatura yordamchisi tezroq javob beradi",
+    "Bosh ekrandagi yozuv maydoni: yozib o'chirilsa, ichidagi yozuv qayta chiqmaydi"
   ]
 }
